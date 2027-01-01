@@ -111,4 +111,16 @@
     </plugins>
   </build>
 
+  <profiles>
+    <profile>
+      <id>jdk26</id>
+      <activation>
+        <jdk>[26,)</jdk>
+      </activation>
+      <properties>
+        <java.version>26</java.version>
+      </properties>
+    </profile>
+  </profiles>
+
 </project>
